@@ -1,60 +1,81 @@
-<h1 align="center">Software Developer</h1>
+<div align="center">
 
-###
+<img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=72&color=F7F7F7&width=900&height=110&repeat=false&pause=100000&lines=NATHAN+HENRICK" alt="NATHAN HENRICK" />
+<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=500&center=true&vCenter=true&size=30&color=5848E5&width=900&height=50&pause=1500&lines=Desenvolvedor+Full+Stack;Vue.js+%C2%B7+Nuxt+%C2%B7+Laravel;Do+front-end+ao+back-end" alt="Desenvolvedor Full Stack" />
 
-<div align="left">
- 💻 Front-end Developer focused on building modern web applications with Vue.js and Nuxt.
-<div>
+<br/>
+
+<a href="https://nathan-henrick-portfolio.vercel.app/"><img src="https://img.shields.io/badge/VER_PORTF%C3%93LIO-5848E5?style=for-the-badge&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/nathan-henrick-martempe-constantino/"><img src="https://img.shields.io/badge/LINKEDIN-0F1010?style=for-the-badge&logo=linkedin&logoColor=9286FF" /></a>
+<a href="mailto:nathanhenrick221@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-0F1010?style=for-the-badge&logo=gmail&logoColor=9286FF" /></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=34&color=9286FF&width=500&height=60&repeat=false&pause=100000&lines=.SOBRE" alt=".SOBRE" />
+
 </div>
-<div align="left">
- 🔗 Experienced in back-end development with Laravel and MySQL, integrating REST APIs using Axios, authentication, and CORS handling.  
+
+Desenvolvedor **Full Stack** com base sólida em front-end e experiência prática em back-end. Desenvolvo e mantenho aplicações web com **Vue**, **Nuxt**, **Laravel** e **MySQL**, da interface à integração com o servidor.
+
+Também cuido da publicação em produção: **deploy em servidores Linux**, atualizações e execução de migrations.
+
+Cursando **Análise e Desenvolvimento de Sistemas** na UNINTER.
+
+<p align="center">
+  <img width="100%" src="./banner.svg" alt="Terminal fazendo deploy" />
+</p>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=34&color=9286FF&width=500&height=60&repeat=false&pause=100000&lines=.STACK" alt=".STACK" />
+
+**FRONT-END**<br/><br/>
+<img alt="Vue.js" title="Vue.js" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" />&nbsp;&nbsp;<img alt="Nuxt" title="Nuxt" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nuxtjs/nuxtjs-original.svg" />&nbsp;&nbsp;<img alt="Pinia" title="Pinia" height="45" width="45" src="https://cdn.simpleicons.org/pinia/FFD859" />&nbsp;&nbsp;<img alt="React" title="React" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" />&nbsp;&nbsp;<img alt="React Native" title="React Native" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" />&nbsp;&nbsp;<img alt="Next.js" title="Next.js" height="45" width="45" src="https://cdn.simpleicons.org/nextdotjs/white" />&nbsp;&nbsp;<img alt="TypeScript" title="TypeScript" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" />&nbsp;&nbsp;<img alt="JavaScript" title="JavaScript" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" />&nbsp;&nbsp;<img alt="Tailwind CSS" title="Tailwind CSS" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" />&nbsp;&nbsp;<img alt="Sass" title="Sass" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" />&nbsp;&nbsp;<img alt="HTML5" title="HTML5" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />&nbsp;&nbsp;<img alt="CSS3" title="CSS3" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
+
+**BACK-END** <sub>· APIs REST</sub><br/><br/>
+<img alt="PHP" title="PHP" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" />&nbsp;&nbsp;<img alt="Laravel" title="Laravel" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" />&nbsp;&nbsp;<img alt="Node.js" title="Node.js" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" />&nbsp;&nbsp;<img alt="MySQL" title="MySQL" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" />&nbsp;&nbsp;<img alt="PostgreSQL" title="PostgreSQL" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" />&nbsp;&nbsp;<img alt="Linux" title="Linux" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" />
+
+**TESTES E FERRAMENTAS**<br/><br/>
+<img alt="Vitest" title="Vitest" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" />&nbsp;&nbsp;<img alt="Playwright" title="Playwright" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" />&nbsp;&nbsp;<img alt="Git" title="Git" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" />&nbsp;&nbsp;<img alt="GitHub" title="GitHub" height="45" width="45" src="https://cdn.simpleicons.org/github/white" />&nbsp;&nbsp;<img alt="Docker" title="Docker" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" />&nbsp;&nbsp;<img alt="Postman" title="Postman" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" />&nbsp;&nbsp;<img alt="Figma" title="Figma" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" />
+
 </div>
-<div align="left">
- 🚀 Currently transitioning to Full-stack Development, studying database design, API development, and structuring robust back-end projects with Laravel. 
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=34&color=9286FF&width=500&height=60&repeat=false&pause=100000&lines=.EXPERI%C3%8ANCIA" alt=".EXPERIÊNCIA" />
+
 </div>
 
----
+### Centrion Web <sub>· Remoto</sub>
 
-### 🛠️ Technologies & Tools  
+> **Desenvolvedor Full Stack Júnior** <sub>· OUT 2025 — ATUAL</sub><br/>
+> Desenvolvimento completo de aplicações web: APIs, regras de negócio, integração entre as camadas e colaboração no design de interfaces.<br/>
+> <code>Vue.js</code> <code>Nuxt</code> <code>React Native</code> <code>Laravel</code> <code>MySQL</code> 
 
-- **Front-end:**  
-  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-  ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
-  ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-  ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-  ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vue.js&logoColor=4FC08D)
-  ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00C58E?style=flat&logo=nuxt.js&logoColor=white)
-  ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-  ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-  ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=greensock&logoColor=white)
+> **Estagiário Front-end** <sub>· ABR 2025 — OUT 2025 · Umuarama, PR</sub><br/>
+> Manutenção e criação de funcionalidades completas e integração do front-end com o back-end.<br/>
+> <code>Vue.js</code> <code>Nuxt</code> <code>Laravel</code> <code>MySQL</code> <code>Figma</code> 
 
-- **Back-end:**  
-  ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-  ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-  ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+<div align="center">
 
-- **DevOps:**  
-  ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=34&color=9286FF&width=500&height=60&repeat=false&pause=100000&lines=.GITHUB" alt=".GITHUB" />
 
-- **Design:**  
-  ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-  ![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat&logo=adobe%20photoshop&logoColor=white)
-  ![Inkscape](https://img.shields.io/badge/Inkscape-000000?style=flat&logo=inkscape&logoColor=white)
-</div>
-###
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nathanhenrick&show_icons=true&include_all_commits=true&count_private=true&bg_color=0f1010&title_color=9286ff&icon_color=5848e5&text_color=f7f7f7&hide_border=true&border_radius=0" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathanhenrick&layout=compact&hide=blade&bg_color=0f1010&title_color=9286ff&icon_color=5848e5&text_color=f7f7f7&hide_border=true&border_radius=0" />
 
-<picture align="center">
+<img src="https://streak-stats.demolab.com?user=nathanhenrick&locale=pt_BR&background=0F1010&ring=5848E5&fire=9286FF&currStreakLabel=9286FF&sideLabels=F7F7F7&currStreakNum=F7F7F7&sideNums=F7F7F7&dates=D1D5DB&stroke=0F1010&hide_border=true&border_radius=0" />
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nathanhenrick/nathanhenrick/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nathanhenrick/nathanhenrick/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/nathanhenrick/nathanhenrick/output/pacman-contribution-graph.svg">
+  <img width="100%" alt="Pac-Man comendo minhas contribuições" src="https://raw.githubusercontent.com/nathanhenrick/nathanhenrick/output/pacman-contribution-graph.svg">
 </picture>
 
-![nathanhenrick's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nathanhenrick&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
+<img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=34&color=9286FF&width=500&height=60&repeat=false&pause=100000&lines=.CONTATO" alt=".CONTATO" />
+
+Tem um projeto, uma vaga ou quer trocar uma ideia? Me chama por qualquer um dos canais abaixo.
+
+<a href="mailto:nathanhenrick221@gmail.com"><img src="https://img.shields.io/badge/nathanhenrick221@gmail.com-5848E5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/nathan-henrick-martempe-constantino/"><img src="https://img.shields.io/badge/Nathan_Henrick-0F1010?style=for-the-badge&logo=linkedin&logoColor=9286FF" /></a>
+
+</div>
