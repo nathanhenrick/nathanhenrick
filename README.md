@@ -57,18 +57,24 @@ Cursando **Análise e Desenvolvimento de Sistemas** na UNINTER.
 > Manutenção e criação de funcionalidades completas e integração do front-end com o back-end.<br/>
 > <code>Vue.js</code> <code>Nuxt</code> <code>Laravel</code> <code>MySQL</code> <code>Figma</code> 
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=34&color=9286FF&width=500&height=60&repeat=false&pause=100000&lines=.GITHUB" alt=".GITHUB" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathanhenrick&layout=compact&hide=blade&card_width=320&bg_color=0f1010&title_color=9286ff&icon_color=5848e5&text_color=f7f7f7&hide_border=true&border_radius=0" />
+  &nbsp;
+  <img height="180" src="https://streak-stats.demolab.com?user=nathanhenrick&locale=pt_BR&background=0F1010&ring=5848E5&fire=9286FF&currStreakLabel=9286FF&sideLabels=F7F7F7&currStreakNum=F7F7F7&sideNums=F7F7F7&dates=D1D5DB&stroke=0F1010&hide_border=true&border_radius=0" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nathanhenrick/nathanhenrick/output/pacman-contribution-graph-dark.svg">
+    <img width="100%" alt="Pac-Man comendo minhas contribuições" src="https://raw.githubusercontent.com/nathanhenrick/nathanhenrick/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=34&color=9286FF&width=500&height=60&repeat=false&pause=100000&lines=.GITHUB" alt=".GITHUB" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathanhenrick&layout=compact&hide=blade&bg_color=0f1010&title_color=9286ff&icon_color=5848e5&text_color=f7f7f7&hide_border=true&border_radius=0" />
-
-<img src="https://streak-stats.demolab.com?user=nathanhenrick&locale=pt_BR&background=0F1010&ring=5848E5&fire=9286FF&currStreakLabel=9286FF&sideLabels=F7F7F7&currStreakNum=F7F7F7&sideNums=F7F7F7&dates=D1D5DB&stroke=0F1010&hide_border=true&border_radius=0" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nathanhenrick/nathanhenrick/output/pacman-contribution-graph-dark.svg">
-  <img width="100%" alt="Pac-Man comendo minhas contribuições" src="https://raw.githubusercontent.com/nathanhenrick/nathanhenrick/output/pacman-contribution-graph.svg">
-</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Tomorrow&weight=700&center=true&vCenter=true&size=34&color=9286FF&width=500&height=60&repeat=false&pause=100000&lines=.CONTATO" alt=".CONTATO" />
 
