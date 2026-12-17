@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="'Tomorrow','Fira Code',Consolas,'Courier New',monospace">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#5848e5" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5848e5" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#5848e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9286ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#9286ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#9286ff" stop-opacity="0"/>
+    </linearGradient>
+    <!-- digitação: cada linha é revelada por um retângulo que cresce -->
+    <clipPath id="l1"><rect x="0" y="0" height="300" width="0"><animate attributeName="width" dur="10s" repeatCount="indefinite" values="0;0;230;230" keyTimes="0;.04;.14;1"/></rect></clipPath>
+    <clipPath id="l2"><rect x="0" y="0" height="300" width="0"><animate attributeName="width" dur="10s" repeatCount="indefinite" values="0;0;210;210" keyTimes="0;.18;.30;1"/></rect></clipPath>
+    <clipPath id="l3"><rect x="0" y="0" height="300" width="0"><animate attributeName="width" dur="10s" repeatCount="indefinite" values="0;0;260;260" keyTimes="0;.34;.36;1"/></rect></clipPath>
+    <clipPath id="l4"><rect x="0" y="0" height="300" width="0"><animate attributeName="width" dur="10s" repeatCount="indefinite" values="0;0;330;330" keyTimes="0;.42;.56;1"/></rect></clipPath>
+    <clipPath id="l5"><rect x="0" y="0" height="300" width="0"><animate attributeName="width" dur="10s" repeatCount="indefinite" values="0;0;330;330" keyTimes="0;.60;.62;1"/></rect></clipPath>
+  </defs>
+
+  <style>
+    .float { animation: sobe 9s linear infinite; }
+    .f2 { animation-delay: -3s; } .f3 { animation-delay: -6s; } .f4 { animation-delay: -1.5s; } .f5 { animation-delay: -4.5s; } .f6 { animation-delay: -7.5s; }
+    @keyframes sobe { 0% { transform: translateY(40px); opacity: 0 } 15% { opacity: .55 } 85% { opacity: .55 } 100% { transform: translateY(-60px); opacity: 0 } }
+    .pulsa { animation: pulsa 6s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .p2 { animation-delay: -3s; }
+    @keyframes pulsa { 0%,100% { opacity: .55; transform: scale(1) } 50% { opacity: 1; transform: scale(1.15) } }
+    .cursor { animation: pisca 1s steps(1) infinite; }
+    @keyframes pisca { 50% { opacity: 0 } }
+    .varre { animation: varre 5s linear infinite; }
+    @keyframes varre { from { transform: translateY(-120px) } to { transform: translateY(320px) } }
+  </style>
+
+  <!-- fundo -->
+  <rect width="1000" height="300" fill="#0f1010"/>
+  <rect width="1000" height="300" fill="url(#grid)"/>
+  <ellipse class="pulsa" cx="170" cy="230" rx="260" ry="170" fill="url(#glow)"/>
+  <ellipse class="pulsa p2" cx="840" cy="70" rx="260" ry="170" fill="url(#glow)"/>
+  <rect class="varre" x="0" y="0" width="1000" height="110" fill="url(#scan)"/>
+
+  <!-- códigos flutuando nas laterais -->
+  <g font-size="15" fill="#9286ff">
+    <text class="float" x="40" y="80">&lt;template&gt;</text>
+    <text class="float f2" x="70" y="170">useFetch()</text>
+    <text class="float f3" x="30" y="260">defineStore()</text>
+    <text class="float f4" x="810" y="110">Route::get()</text>
+    <text class="float f5" x="840" y="200">SELECT * FROM</text>
+    <text class="float f6" x="800" y="280">Schema::create</text>
+  </g>
+
+  <!-- terminal -->
+  <g transform="translate(260 45)">
+    <rect width="480" height="210" fill="#0f1010" stroke="#5848e5" stroke-width="1.5"/>
+    <rect width="480" height="30" fill="#5848e5" fill-opacity=".18"/>
+    <rect x="0" y="0" width="480" height="30" fill="none" stroke="#5848e5" stroke-width="1.5"/>
+    <rect x="12" y="11" width="8" height="8" fill="#9286ff"/>
+    <rect x="26" y="11" width="8" height="8" fill="#9286ff" fill-opacity=".6"/>
+    <rect x="40" y="11" width="8" height="8" fill="#9286ff" fill-opacity=".3"/>
+    <text x="240" y="20" font-size="12" fill="#d1d5db" text-anchor="middle" letter-spacing="1">NATHAN@DEV: ~</text>
+
+    <g font-size="15" transform="translate(22 0)">
+      <text y="66" clip-path="url(#l1)"><tspan fill="#9286ff">$ </tspan><tspan fill="#f7f7f7">git push origin main</tspan></text>
+      <text y="96" clip-path="url(#l2)"><tspan fill="#9286ff">$ </tspan><tspan fill="#f7f7f7">php artisan migrate</tspan></text>
+      <text y="124" clip-path="url(#l3)" fill="#5848e5" font-weight="700">  ✓ Migrations executadas</text>
+      <text y="154" clip-path="url(#l4)"><tspan fill="#9286ff">$ </tspan><tspan fill="#f7f7f7">npm run build &amp;&amp; pm2 restart</tspan></text>
+      <text y="182" clip-path="url(#l5)" fill="#5848e5" font-weight="700">  ✓ Deploy em produção concluído</text>
+      <rect class="cursor" x="0" y="190" width="9" height="16" fill="#9286ff"/>
+    </g>
+  </g>
+</svg>
