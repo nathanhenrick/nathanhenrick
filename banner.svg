@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="'Tomorrow','Fira Code',Consolas,'Courier New',monospace">
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#5848e5" stroke-opacity=".12" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#d72638" stroke-opacity=".12" stroke-width="1"/>
     </pattern>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#5848e5" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#5848e5" stop-opacity="0"/>
+      <stop offset="0" stop-color="#d72638" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#d72638" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#9286ff" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#9286ff" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#9286ff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#f23e46" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#f23e46" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#f23e46" stop-opacity="0"/>
     </linearGradient>
     <!-- digitação: cada linha é revelada por um retângulo que cresce -->
     <clipPath id="l1"><rect x="0" y="0" height="300" width="0"><animate attributeName="width" dur="10s" repeatCount="indefinite" values="0;0;230;230" keyTimes="0;.04;.14;1"/></rect></clipPath>
@@ -41,7 +41,7 @@
   <rect class="varre" x="0" y="0" width="1000" height="110" fill="url(#scan)"/>
 
   <!-- códigos flutuando nas laterais -->
-  <g font-size="15" fill="#9286ff">
+  <g font-size="15" fill="#f23e46">
     <text class="float" x="40" y="80">&lt;template&gt;</text>
     <text class="float f2" x="70" y="170">useFetch()</text>
     <text class="float f3" x="30" y="260">defineStore()</text>
@@ -52,21 +52,21 @@
 
   <!-- terminal -->
   <g transform="translate(260 45)">
-    <rect width="480" height="210" fill="#0f1010" stroke="#5848e5" stroke-width="1.5"/>
-    <rect width="480" height="30" fill="#5848e5" fill-opacity=".18"/>
-    <rect x="0" y="0" width="480" height="30" fill="none" stroke="#5848e5" stroke-width="1.5"/>
-    <rect x="12" y="11" width="8" height="8" fill="#9286ff"/>
-    <rect x="26" y="11" width="8" height="8" fill="#9286ff" fill-opacity=".6"/>
-    <rect x="40" y="11" width="8" height="8" fill="#9286ff" fill-opacity=".3"/>
+    <rect width="480" height="210" fill="#0f1010" stroke="#d72638" stroke-width="1.5"/>
+    <rect width="480" height="30" fill="#d72638" fill-opacity=".18"/>
+    <rect x="0" y="0" width="480" height="30" fill="none" stroke="#d72638" stroke-width="1.5"/>
+    <rect x="12" y="11" width="8" height="8" fill="#f23e46"/>
+    <rect x="26" y="11" width="8" height="8" fill="#f23e46" fill-opacity=".6"/>
+    <rect x="40" y="11" width="8" height="8" fill="#f23e46" fill-opacity=".3"/>
     <text x="240" y="20" font-size="12" fill="#d1d5db" text-anchor="middle" letter-spacing="1">NATHAN@DEV: ~</text>
 
     <g font-size="15" transform="translate(22 0)">
-      <text y="66" clip-path="url(#l1)"><tspan fill="#9286ff">$ </tspan><tspan fill="#f7f7f7">git push origin main</tspan></text>
-      <text y="96" clip-path="url(#l2)"><tspan fill="#9286ff">$ </tspan><tspan fill="#f7f7f7">php artisan migrate</tspan></text>
-      <text y="124" clip-path="url(#l3)" fill="#5848e5" font-weight="700">  ✓ Migrations executadas</text>
-      <text y="154" clip-path="url(#l4)"><tspan fill="#9286ff">$ </tspan><tspan fill="#f7f7f7">npm run build &amp;&amp; pm2 restart</tspan></text>
-      <text y="182" clip-path="url(#l5)" fill="#5848e5" font-weight="700">  ✓ Deploy em produção concluído</text>
-      <rect class="cursor" x="0" y="190" width="9" height="16" fill="#9286ff"/>
+      <text y="66" clip-path="url(#l1)"><tspan fill="#f23e46">$ </tspan><tspan fill="#f7f7f7">git push origin main</tspan></text>
+      <text y="96" clip-path="url(#l2)"><tspan fill="#f23e46">$ </tspan><tspan fill="#f7f7f7">php artisan migrate</tspan></text>
+      <text y="124" clip-path="url(#l3)" fill="#d72638" font-weight="700">  ✓ Migrations executadas</text>
+      <text y="154" clip-path="url(#l4)"><tspan fill="#f23e46">$ </tspan><tspan fill="#f7f7f7">npm run build &amp;&amp; pm2 restart</tspan></text>
+      <text y="182" clip-path="url(#l5)" fill="#d72638" font-weight="700">  ✓ Deploy em produção concluído</text>
+      <rect class="cursor" x="0" y="190" width="9" height="16" fill="#f23e46"/>
     </g>
   </g>
 </svg>
